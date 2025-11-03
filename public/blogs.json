@@ -1,0 +1,56 @@
+[
+
+
+  {
+    "id": 1,
+    "title": "Cake & Milk",
+    "slug": "top-5-programming-languages-2025",
+    "author": "Rahim Uddin",
+    "date": "2025-12-05",
+    "image": "https://ibb.co.com/MDp5ntx1",
+    "category_id": 1,
+    "thumbnail": "https://example.com/images/programming.jpg",
+    "excerpt": "A quick look at the most in-demand programming languages of 2025...",
+    "shortDescription": "Discover the top 5 programming languages dominating the tech industry in 2025.",
+    "longDescription": "Programming languages evolve fast. In 2025, Python, JavaScript, Go, Rust, and TypeScript continue to lead. Each offers distinct advantages, from web development to AI and system programming. Developers focusing on these can future-proof their careers.",
+    "content": "<p>In 2025, <strong>Python</strong> remains king due to its versatility. <strong>JavaScript</strong> dominates web apps. <strong>Go</strong> is rising in backend systems. <strong>Rust</strong> shines in security, while <strong>TypeScript</strong> ensures robust frontends.</p>",
+    "tags": ["programming", "technology", "career", "development"],
+    "views": 15230,
+    "readTime": "26 items"
+  },
+  {
+    "id": 2,
+    "title": "Organic Kiwi",
+    "slug": "https://i.ibb.co.com/HD6X7Mw5/cat-12.png",
+    "author": "Sadia Karim",
+    "date": "2025-10-15",
+    "image": "https://ibb.co.com/k6WQzZjn",
+    "category_id": 2,
+    "thumbnail": "https://example.com/images/ai-tools.jpg",
+    "excerpt": "Explore cutting-edge AI tools that make development smarter and faster.",
+    "shortDescription": "Boost productivity with AI tools designed for modern developers.",
+    "longDescription": "From code generation to debugging, AI tools are revolutionizing how developers work. GitHub Copilot, ChatGPT, and Tabnine help automate repetitive coding tasks, allowing devs to focus on creativity and logic.",
+    "content": "<p>AI assistants like <strong>Copilot</strong> and <strong>ChatGPT</strong> integrate seamlessly into IDEs, helping developers generate optimized code faster.</p>",
+    "tags": ["AI", "developer", "productivity", "tools"],
+    "views": 18450,
+    "readTime": "28 items"
+  },
+  {
+    "id": 3,
+    "title": "Custard Apple",
+    "slug": "future-of-web-design-2025",
+    "author": "Tariq Hasan",
+    "date": "2025-09-20",
+    "image": "https://ibb.co.com/qFWw3YSQ",
+    "category_id": 3,
+    "thumbnail": "https://example.com/images/web-design.jpg",
+    "excerpt": "Modern web design is evolving fast with new tools and user expectations.",
+    "shortDescription": "Explore the latest web design trends shaping digital experiences in 2025.",
+    "longDescription": "Web design in 2025 is minimalistic, interactive, and user-focused. Designers are using AI to craft personalized experiences while balancing accessibility and performance.",
+    "content": "<p>Dark mode, motion design, and AI-driven UX are dominating the web in 2025.</p>",
+    "tags": ["web design", "UI/UX", "frontend", "trends"],
+    "views": 9250,
+    "readTime": "43 items"
+  }
+ 
+]
