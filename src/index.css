@@ -1,2 +1,13 @@
 @import "tailwindcss";
 @plugin "daisyui";
+
+.tc{
+    font-size: 17px;
+    
+}
+.tp{
+    font-size: 13px;
+}
+.th{
+    font-size: 15px;
+}

@@ -44,8 +44,8 @@ const ContactContainer = () => {
                                  
                 </div>
             </div>
-            <div className=' items-center container mx-auto'>
-                <img className='h-100 w-420 py-7' src="src/assets/Image/images (3).jpeg" alt="" />
+            <div className=' py-7'>
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.4851008789096!2d90.42419807526656!3d23.76573408818768!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c754583dd209%3A0xdd0c5fcc7d2d3836!2sBdcalling%20IT%20Ltd.%20-%20Corporate%20Office!5e0!3m2!1sen!2sbd!4v1763915946449!5m2!1sen!2sbd"  className='h-80 w-400 rounded-md' ></iframe>
             </div>
         </div>
     );

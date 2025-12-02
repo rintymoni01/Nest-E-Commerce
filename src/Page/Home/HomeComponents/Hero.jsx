@@ -6,7 +6,7 @@ import { PiTelegramLogoDuotone } from "react-icons/pi";
 
 function Hero() {
   return (
-    <section className="mt-8  bg-[#F3EACD] rounded-4xl">
+    <section className="mt-8  bg-[url(/image/slide.png)] bg-cover   rounded-4xl">
       
          <div className='flex justify-between items-center container mx-auto px-8 h-120'>
              <div className='pl-2 '>
@@ -24,11 +24,7 @@ function Hero() {
           </div>
        
         <div className="  ">
-          <img 
-            src="src/assets/Image/download__2_-removebg-preview.png"
-            alt=""
-            className="h-120 "
-          />
+          
        
       </div>
          </div>

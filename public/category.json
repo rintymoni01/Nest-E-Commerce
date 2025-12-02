@@ -1,0 +1,365 @@
+[
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+  {
+    "id": 1,
+    "name": "Apple",
+    "image": "/image/cat-1.png",
+    "items": 25,
+    "shortDescription": "Fresh red apples packed with nutrients.",
+    "author": "AI Writer",
+    "views": 950,
+    "readTime": "2 min",
+    "tags": ["apple", "red", "fruit", "fresh"]
+  },
+  {
+    "id": 2,
+    "name": "Banana",
+    "image": "/image/cat-2.png",
+    "items": 18,
+    "shortDescription": "Ripe bananas high in potassium.",
+    "author": "AI Writer",
+    "views": 1200,
+    "readTime": "2 min",
+    "tags": ["banana", "yellow", "fruit", "sweet"]
+  },
+  {
+    "id": 3,
+    "name": "Orange",
+    "image": "/image/cat-3.png",
+    "items": 30,
+    "shortDescription": "Juicy oranges rich in Vitamin C.",
+    "author": "AI Writer",
+    "views": 1450,
+    "readTime": "2 min",
+    "tags": ["orange", "citrus", "vitamin-c", "fresh"]
+  },
+  {
+    "id": 4,
+    "name": "Mango",
+    "image": "/image/cat-4.png",
+    "items": 12,
+    "shortDescription": "Sweet and juicy tropical mangoes.",
+    "author": "AI Writer",
+    "views": 1780,
+    "readTime": "3 min",
+    "tags": ["mango", "tropical", "yellow", "sweet"]
+  },
+  {
+    "id": 5,
+    "name": "Grapes",
+    "image": "/image/cat-11.png",
+    "items": 22,
+    "shortDescription": "Fresh grapes packed with antioxidants.",
+    "author": "AI Writer",
+    "views": 1320,
+    "readTime": "2 min",
+    "tags": ["grapes", "purple", "fruit", "fresh"]
+  },
+  {
+    "id": 6,
+    "name": "Pineapple",
+    "image": "/image/cat-9.png",
+    "items": 14,
+    "shortDescription": "Tropical pineapples with a tangy taste.",
+    "author": "AI Writer",
+    "views": 990,
+    "readTime": "2 min",
+    "tags": ["pineapple", "tropical", "fruit", "tangy"]
+  },
+  {
+    "id": 7,
+    "name": "Strawberry",
+    "image": "/image/cat-11.png",
+    "items": 28,
+    "shortDescription": "Sweet strawberries full of flavor.",
+    "author": "AI Writer",
+    "views": 2100,
+    "readTime": "2 min",
+    "tags": ["strawberry", "red", "berries", "sweet"]
+  },
+  {
+    "id": 8,
+    "name": "Blueberry",
+    "image": "/image/cat-12.png",
+    "items": 17,
+    "shortDescription": "Fresh blueberries rich in antioxidants.",
+    "author": "AI Writer",
+    "views": 870,
+    "readTime": "2 min",
+    "tags": ["blueberry", "blue", "berries", "antioxidants"]
+  },
+  {
+    "id": 9,
+    "name": "Watermelon",
+    "image": "/image/cat-4.png",
+    "items": 9,
+    "shortDescription": "Juicy watermelons perfect for summer.",
+    "author": "AI Writer",
+    "views": 1980,
+    "readTime": "2 min",
+    "tags": ["watermelon", "summer", "red", "fresh"]
+  },
+  {
+    "id": 10,
+    "name": "Kiwi",
+    "image": "/image/cat-14.png",
+    "items": 19,
+    "shortDescription": "Tangy kiwis rich in antioxidants and vitamins.",
+    "author": "AI Writer",
+    "views": 1110,
+    "readTime": "2 min",
+    "tags": ["kiwi", "green", "vitamins", "tangy"]
+  },
+  {
+    "id": 11,
+    "name": "Papaya",
+    "image": "/image/cat-15.png",
+    "items": 16,
+    "shortDescription": "Soft and sweet papayas good for digestion.",
+    "author": "AI Writer",
+    "views": 760,
+    "readTime": "2 min",
+    "tags": ["papaya", "orange", "tropical", "healthy"]
+  },
+  {
+    "id": 12,
+    "name": "Guava",
+    "image": " /image/cat-1.png",
+    "items": 21,
+    "shortDescription": "Crisp guavas packed with Vitamin C.",
+    "author": "AI Writer",
+    "views": 840,
+    "readTime": "2 min",
+    "tags": ["guava", "green", "fruit", "fresh"]
+  },
+  {
+    "id": 13,
+    "name": "Pomegranate",
+    "image": "/image/cat-11.png",
+    "items": 11,
+    "shortDescription": "Juicy pomegranates rich in antioxidants.",
+    "author": "AI Writer",
+    "views": 1500,
+    "readTime": "3 min",
+    "tags": ["pomegranate", "red", "antioxidants", "fruit"]
+  },
+  {
+    "id": 14,
+    "name": "Avocado",
+    "image": "https://i.ibb.co.com/gbQWGMBq/thumbnail-2.jpg",
+    "items": 10,
+    "shortDescription": "Creamy avocados rich in healthy fats.",
+    "author": "AI Writer",
+    "views": 1900,
+    "readTime": "3 min",
+    "tags": ["avocado", "green", "healthy", "fat"]
+  },
+  {
+    "id": 15,
+    "name": "Lemon",
+    "image": "/image/thumbnail-8.jpg",
+    "items": 32,
+    "shortDescription": "Fresh lemons perfect for detox drinks.",
+    "author": "AI Writer",
+    "views": 1330,
+    "readTime": "1 min",
+    "tags": ["lemon", "yellow", "citrus", "fresh"]
+  },
+  {
+    "id": 16,
+    "name": "Cherry",
+    "image": "https://i.ibb.co.com/QvKL8LDB/thumbnail-4.jpg",
+    "items": 26,
+    "shortDescription": "Sweet cherries packed with nutrients.",
+    "author": "AI Writer",
+    "views": 1650,
+    "readTime": "2 min",
+    "tags": ["cherry", "red", "berries", "sweet"]
+  },
+  {
+    "id": 17,
+    "name": "Pear",
+    "image": "/image/product-14-1.jpg",
+    "items": 20,
+    "shortDescription": "Juicy pears with a soft texture.",
+    "author": "AI Writer",
+    "views": 680,
+    "readTime": "1 min",
+    "tags": ["pear", "green", "fruit", "juicy"]
+  },
+  {
+    "id": 18,
+    "name": "Blackberry",
+    "image": "https://i.ibb.co.com/nKJSWcd/thumbnail-11.jpg",
+    "items": 14,
+    "shortDescription": "Fresh blackberries rich in nutrients.",
+    "author": "AI Writer",
+    "views": 910,
+    "readTime": "2 min",
+    "tags": ["blackberry", "berries", "purple", "fresh"]
+  },
+  {
+    "id": 19,
+    "name": "Coconut",
+    "image": "/image/thumbnail-8.jpg",
+    "items": 8,
+    "shortDescription": "Fresh coconuts full of hydrating water.",
+    "author": "AI Writer",
+    "views": 780,
+    "readTime": "2 min",
+    "tags": ["coconut", "tropical", "white", "hydrating"]
+  },
+  {
+    "id": 20,
+    "name": "Dragon Fruit",
+    "image": "https://i.ibb.co.com/KcJ9NxGb/thumbnail-5.jpg",
+    "items": 7,
+    "shortDescription": "Exotic dragon fruits with vibrant colors.",
+    "author": "AI Writer",
+    "views": 1750,
+    "readTime": "3 min",
+    "tags": ["dragonfruit", "pink", "exotic", "tropical"]
+  },
+  {
+    "id": 21,
+    "name": "Peach",
+    "image": "https://i.ibb.co.com/LXwWfwNg/thumbnail-3.jpg",
+    "items": 26,
+    "shortDescription": "Fresh and juicy peaches packed with natural sweetness.",
+    "author": "AI Writer",
+    "views": 1240,
+    "readTime": "2 min",
+    "tags": ["peach", "fresh", "fruits", "sweet"]
+  },
+  {
+    "id": 22,
+    "name": "Apple",
+    "image": "https://i.ibb.co.com/QvKL8LDB/thumbnail-4.jpg",
+    "items": 34,
+    "shortDescription": "Crisp red apples rich in fiber and vitamins.",
+    "author": "AI Writer",
+    "views": 1810,
+    "readTime": "3 min",
+    "tags": ["apple", "healthy", "crunchy", "organic"]
+  },
+  {
+    "id": 23,
+    "name": "Banana",
+    "image": "https://i.ibb.co.com/KcJ9NxGb/thumbnail-5.jpg",
+    "items": 18,
+    "shortDescription": "Soft and energy-filled bananas perfect for snacks.",
+    "author": "AI Writer",
+    "views": 960,
+    "readTime": "1 min",
+    "tags": ["banana", "energy", "snack", "yellow"]
+  },
+  {
+    "id": 24,
+    "name": "Grapes",
+    "image": "https://i.ibb.co.com/s9bJySFt/thumbnail-7.jpg",
+    "items": 22,
+    "shortDescription": "Seedless grapes bursting with refreshing flavor.",
+    "author": "AI Writer",
+    "views": 1420,
+    "readTime": "2 min",
+    "tags": ["grapes", "juicy", "green", "fresh"]
+  },
+  {
+    "id": 25,
+    "name": "Orange",
+    "image": "https://i.ibb.co.com/svWdkSnQ/thumbnail-9.jpg",
+    "items": 29,
+    "shortDescription": "Citrus-rich oranges packed with vitamin C.",
+    "author": "AI Writer",
+    "views": 1670,
+    "readTime": "2 min",
+    "tags": ["orange", "citrus", "vitaminC", "fresh"]
+  },
+  {
+    "id": 26,
+    "name": "Strawberry",
+    "image": "https://i.ibb.co.com/G4cw3486/thumbnail-10.jpg",
+    "items": 17,
+    "shortDescription": "Bright red strawberries with a perfect balance of sweet and tart.",
+    "author": "AI Writer",
+    "views": 1530,
+    "readTime": "2 min",
+    "tags": ["strawberry", "red", "sweet", "berries"]
+  },
+  {
+    "id": 27,
+    "name": "Pineapple",
+    "image": "https://i.ibb.co.com/nKJSWcd/thumbnail-11.jpg",
+    "items": 14,
+    "shortDescription": "Tropical pineapples with a bold and tangy taste.",
+    "author": "AI Writer",
+    "views": 840,
+    "readTime": "1 min",
+    "tags": ["pineapple", "tropical", "tangy", "yellow"]
+  },
+  {
+    "id": 28,
+    "name": "Mango",
+    "image": "https://i.ibb.co.com/V0H2dmjS/thumbnail-12.jpg",
+    "items": 31,
+    "shortDescription": "Sweet and aromatic mangoes loved by everyone.",
+    "author": "AI Writer",
+    "views": 2100,
+    "readTime": "3 min",
+    "tags": ["mango", "sweet", "summer", "juicy"]
+  },
+  {
+    "id": 29,
+    "name": "Watermelon",
+    "image": "https://i.ibb.co.com/gbQWGMBq/thumbnail-2.jpg",
+    "items": 12,
+    "shortDescription": "Refreshing watermelons packed with hydration.",
+    "author": "AI Writer",
+    "views": 980,
+    "readTime": "1 min",
+    "tags": ["watermelon", "hydration", "summer", "fresh"]
+  },
+  {
+    "id": 30,
+    "name": "Kiwi",
+    "image": "https://i.ibb.co.com/PsBgp3H9/thumbnail-1.jpg",
+    "items": 19,
+    "shortDescription": "Tangy kiwis rich in antioxidants and vitamins.",
+    "author": "AI Writer",
+    "views": 1110,
+    "readTime": "2 min",
+    "tags": ["kiwi", "green", "vitamins", "tangy"]
+  }
+  
+]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
