@@ -9,7 +9,7 @@ const TopHeader = () => {
        <div className='shadow-md '>
          <div className='flex gap-15 items-center px-8 pb-5 '>
            <div className=''>
-             <img className=' w-48' src="public/image/logo.svg" alt="" />
+             <img className=' w-48' src="/image/logo.svg" alt="" />
            </div>
             <div>
                  <div className='flex gap-2 border h-12 w-130 border-[#00D390] rounded-md items-center'>

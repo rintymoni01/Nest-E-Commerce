@@ -126,7 +126,7 @@ const ContactComponents = () => {
                                 </div>
                                    
                                 <div className=''>
-                                   <img className='h-67 w-148' src="public/image/banner-13.png" alt="" />
+                                   <img className='h-67 w-148' src="/image/banner-13.png" alt="" />
             
             </div>
                                    </div>

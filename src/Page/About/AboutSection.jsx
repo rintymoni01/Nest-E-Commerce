@@ -95,7 +95,7 @@ const AboutSection = () => {
 <div>
     <div className=' pt-10'>
         <h3 className='text-4xl font-bold pl-170 items-center justify-center text-gray-800'>Our Team</h3>
-    <img className='items-center pl-175 py-3 justify-center' src="public/image/wave.png" alt="" />
+    <img className='items-center pl-175 py-3 justify-center' src="/image/wave.png" alt="" />
     </div>
 </div>
 
@@ -192,7 +192,7 @@ const AboutSection = () => {
                     </div>
                        
                     <div className=''>
-                       <img className='h-68 w-150' src="public/image/banner-13.png" alt="" />
+                       <img className='h-68 w-150' src="/image/banner-13.png" alt="" />
 
 </div>
                        </div>

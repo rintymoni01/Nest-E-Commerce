@@ -14,7 +14,7 @@ const ComponentsCard = () => {
                    </div>
                 </div>
                  <div>
-                <img className='h-40 w-65' src="public/image/banner-1.png" alt="" />
+                <img className='h-40 w-65' src="/image/banner-1.png" alt="" />
             </div>
             
            
@@ -29,7 +29,7 @@ const ComponentsCard = () => {
                    </div>
                 </div>
                  <div>
-                <img className='h-40 w-65' src="public/image/banner-2.png" alt="" />
+                <img className='h-40 w-65' src="/image/banner-2.png" alt="" />
             </div>
             
            
@@ -44,7 +44,7 @@ const ComponentsCard = () => {
                    </div>
                 </div>
                  <div>
-                <img className='h-40 w-65' src="public/image/banner-3.png" alt="" />
+                <img className='h-40 w-65' src="/image/banner-3.png" alt="" />
             </div>
             
            

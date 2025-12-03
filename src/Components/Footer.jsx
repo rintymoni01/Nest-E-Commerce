@@ -21,14 +21,14 @@ const Footer = () => {
  <div className='pt-10 items-center container mx-auto px-5 '>
 <div className='flex gap-5'>
     <div className='flex gap-2 items-center w-70  bg-gray-200 py-3 px-2 rounded-md '>
-<img className='h-13 w-16 hover hover:scale-105' src="public/image/category-1.svg" alt="" />
+<img className='h-13 w-16 hover hover:scale-105' src="/image/category-1.svg" alt="" />
 <div>
     <h3  className='text-gray-700 font-bold py-2 pt-2'>Best prices & offers</h3>
     <p className='text-gray-500 text-xs'>Orders $50 or more</p>
 </div>
 </div>
 <div className='flex gap-2 bg-gray-200 w-70  items-center py-3  px-2 rounded-md '>
-<img className='h-13 w-16 hover hover:scale-105' src="public/image/category-2.svg" alt="" />
+<img className='h-13 w-16 hover hover:scale-105' src="/image/category-2.svg" alt="" />
 <div>
     <h3  className='text-gray-700 font-bold py-2 pt-2'>Free delivery</h3>
 
@@ -37,7 +37,7 @@ const Footer = () => {
 </div>
 </div>
 <div className='flex gap-2 bg-gray-200 items-center py-3 w-70 px-2 rounded-md '>
-<img className='h-13 w-16 hover hover:scale-105' src="public/image/category-3.svg" alt="" />
+<img className='h-13 w-16 hover hover:scale-105' src="/image/category-3.svg" alt="" />
 <div>
     <h3  className='text-gray-700 font-bold py-2 pt-2'>Great daily deal</h3>
 
@@ -45,7 +45,7 @@ const Footer = () => {
 </div>
 </div>
 <div className='flex gap-2 bg-gray-200 py-3 w-70  items-center  px-2 rounded-md '>
-<img className='h-13 w-16 hover hover:scale-105' src="public/image/category-4.svg" alt="" />
+<img className='h-13 w-16 hover hover:scale-105' src="/image/category-4.svg" alt="" />
 <div>
     <h3  className='text-gray-700 font-bold py-2 pt-2'>Wide assortment</h3>
 
@@ -53,7 +53,7 @@ const Footer = () => {
 </div>
 </div>
 <div className='flex gap-2 bg-gray-200 py-3 w-70  items-center  px-2 rounded-md '>
-<img className='h-13 w-16 hover hover:scale-105' src="public/image/category-6.svg" alt="" />
+<img className='h-13 w-16 hover hover:scale-105' src="/image/category-6.svg" alt="" />
 <div>
     <h3  className='text-gray-700 font-bold py-2 pt-2'>Easy returns</h3>
 
@@ -80,7 +80,7 @@ const Footer = () => {
 
            <div className='flex justify-between container mx-auto px-10 pt-10'>
            <div >
-            <img src="public/image/logo.svg" alt="" />
+            <img src="/image/logo.svg" alt="" />
             <p className='tp text-gray-800 py-4'>Awesome grocery store website <br /> template</p>
             <div className='flex items-center gap-1 py-2'>
                 <FaLocationDot className='text-[#3BB77E] text-xl'/>
@@ -152,11 +152,11 @@ const Footer = () => {
 
      <div className='items-center container mx-auto px-10'>
            <div className='flex gap-2 pt-5'>
-            <img className='h-10 w-35' src="public/image/app-store.jpg" alt="" />
-            <img className='h-10 w-35' src="public/image/google-play.jpg" alt="" />
+            <img className='h-10 w-35' src="/image/app-store.jpg" alt="" />
+            <img className='h-10 w-35' src="/image/google-play.jpg" alt="" />
         </div>
         <p className='text-gray-500 text-xs py-4'>Secured Payment Gateways</p>
-        <img className='h-8 w-40' src="public/image/payment-method.png" alt="" />
+        <img className='h-8 w-40' src="/image/payment-method.png" alt="" />
  </div>
  <hr className='mt-4 text-gray-300'/>
 <div className='py-10 px-10'>

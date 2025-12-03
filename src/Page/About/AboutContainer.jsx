@@ -6,7 +6,7 @@ const AboutContainer = () => {
            <div>
              <div className='  py-5 flex gap-6 justify-between container mx-auto  '>
                 <div className='border h-95 w-90 px-2 rounded-md border-gray-200  '>
-                    <img className='pt-10 pl-34' src="/public/Image/category-1.svg" alt="" />
+                    <img className='pt-10 pl-34' src="/Image/category-1.svg" alt="" />
                     <div  className=''>
                         <h1 className='text-2xl font-semibold text-center  text-[#253D4E] py-6'>Best Prices & Offers</h1>
                     <p className='text-gray-400 text-center'>There are many variations of passages  <br />of Lorem Ipsum available,
@@ -15,7 +15,7 @@ const AboutContainer = () => {
                     </div>
                 </div>
                 <div className='border h-95 w-90 px-2 rounded-md border-gray-200  '>
-                    <img className='pt-10 pl-34' src="/public/Image/category-2.svg" alt="" />
+                    <img className='pt-10 pl-34' src="/Image/category-2.svg" alt="" />
                     <div  className=''>
                         <h1 className='text-2xl font-semibold text-center  text-[#253D4E] py-6'>Wide Assortment</h1>
                     <p className='text-gray-400 text-center'>There are many variations of passages  <br />of Lorem Ipsum available,
@@ -24,7 +24,7 @@ const AboutContainer = () => {
                     </div>
                 </div>
                 <div className='border h-95 w-90 px-2 rounded-md border-gray-200  '>
-                    <img className='pt-10 pl-34' src="/public/Image/category-3.svg" alt="" />
+                    <img className='pt-10 pl-34' src="/Image/category-3.svg" alt="" />
                     <div  className=''>
                         <h1 className='text-2xl font-semibold text-center  text-[#253D4E] py-6'>Free Delivery</h1>
                     <p className='text-gray-400 text-center'>There are many variations of passages  <br />of Lorem Ipsum available,
@@ -36,7 +36,7 @@ const AboutContainer = () => {
             <div>
                 <div className='  flex gap-6 justify-between container mx-auto '>
                 <div className='border h-95 w-90 px-2 rounded-md border-gray-200  '>
-                    <img className='pt-10 pl-34' src="/public/Image/category-4.svg" alt="" />
+                    <img className='pt-10 pl-34' src="/Image/category-4.svg" alt="" />
                     <div  className=''>
                         <h1 className='text-2xl font-semibold text-center  text-[#253D4E] py-6'>Easy Returns</h1>
                     <p className='text-gray-400 text-center'>There are many variations of passages  <br />of Lorem Ipsum available,
@@ -45,7 +45,7 @@ const AboutContainer = () => {
                     </div>
                 </div>
                 <div className='border h-95 w-90 px-2 rounded-md border-gray-200  '>
-                    <img className='pt-10 pl-34' src="/public/Image/category-5.svg" alt="" />
+                    <img className='pt-10 pl-34' src="/Image/category-5.svg" alt="" />
                     <div  className=''>
                         <h1 className='text-2xl font-semibold text-center  text-[#253D4E] py-6'>100% Satisfaction</h1>
                     <p className='text-gray-400 text-center'>There are many variations of passages  <br />of Lorem Ipsum available,
@@ -54,7 +54,7 @@ const AboutContainer = () => {
                     </div>
                 </div>
                 <div className='border h-95 w-90 px-2 rounded-md border-gray-200  '>
-                    <img className='pt-10 pl-34' src="/public/Image/category-6.svg" alt="" />
+                    <img className='pt-10 pl-34' src="/Image/category-6.svg" alt="" />
                     <div  className=''>
                         <h1 className='text-2xl font-semibold text-center  text-[#253D4E] py-6'>Great Daily Deal</h1>
                     <p className='text-gray-400 text-center'>There are many variations of passages  <br />of Lorem Ipsum available,
